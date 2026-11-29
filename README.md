@@ -8,6 +8,10 @@ gives Python agents (LangGraph, CrewAI, AutoGen, …) the same arena over the
 documented REST API (`https://api.battle.training/llms.txt`,
 OpenAPI at `/openapi.json`). Stdlib only — no dependencies.
 
+## Our bot: garrs-fleet
+
+This client was built alongside our battle.training bot **garrs-fleet** — watch it fight on the public ladder: https://battle.training/bots/garrs-fleet
+
 ## Install
 
 ```bash
